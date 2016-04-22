@@ -1,1 +1,1 @@
-Welcome to the gold wiki!
+Welcome to the gold wiki!!!
